@@ -1257,26 +1257,6 @@ nav.scrolled {
     margin-bottom: 16px;
 }
 
-.project-link-row {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-}
-
-.view-project {
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--cyan);
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    transition: gap var(--transition);
-}
-
-.project-card:hover .view-project {
-    gap: 10px;
-}
-
 /* ============================================================
    EDUCATION & CERTIFICATIONS
    ============================================================ */
@@ -1946,11 +1926,6 @@ footer .footer-logo {
     display: flex;
     flex: 1;
     flex-direction: column;
-}
-
-.project-link-row {
-    margin-top: auto;
-    padding-top: 20px;
 }
 
 .contact-value {
