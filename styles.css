@@ -1907,6 +1907,10 @@ footer .footer-logo {
         font-size: 2.2rem;
     }
 
+    .stat-suffix {
+        font-size: 1.05rem;
+    }
+
     .skills-heatmap {
         grid-template-columns: 1fr;
     }
@@ -2258,6 +2262,17 @@ section[id],
 /* Local résumé files are available in either language from the hero. */
 .resume-downloads {
     margin-top: 12px;
+}
+
+
+/* Keep "+ anos" / "+ years" together on narrow stat cards. */
+.stat-suffix {
+    white-space: nowrap;
+}
+
+/* Companies hired directly have no "via" badge. */
+.company-via:empty {
+    display: none;
 }
 
 /* Project identities make the catalogue easier to scan without replacing its content. */

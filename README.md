@@ -16,7 +16,7 @@ Efeitos adaptados da referência [TopDarkFlames.github.io](https://github.com/To
 
 ## Conteúdo
 
-- Download dos currículos em português e inglês (DOCX) na apresentação, disponível também sem JavaScript.
+- Download dos currículos em português e inglês em PDF na apresentação, disponível também sem JavaScript.
 - Perfil profissional e atuação na Total Express, via Leega Consultoria.
 - Cinco experiências: Total Express / Leega, AgattiTech, Governo de Rondônia, Before e Grupo Energisa.
 - Competências organizadas por contexto, incluindo tecnologias de projetos e laboratórios e tecnologias com familiaridade.
@@ -42,7 +42,15 @@ O redirecionamento preserva parâmetros e âncoras e usa caminhos relativos comp
 
 Para publicar, envie os arquivos para a branch usada pelo GitHub Pages. Se a publicação usar **Deploy from a branch**, selecione essa branch e a pasta **/ (root)** em **Settings → Pages**. Não é necessário servidor de aplicação nem build. A seleção de idioma usa caminhos relativos compatíveis com o subdiretório `/portfolio/`.
 
-Ao atualizar o conteúdo, mantenha `index.html` e `en.html` sincronizados. Os currículos ficam em `assets/resumes/`; publique essa pasta junto com as páginas. Os downloads usam caminhos relativos e o atributo HTML `download`, sem depender de serviços externos ou JavaScript.
+Ao atualizar o conteúdo, mantenha `index.html` e `en.html` sincronizados. Os currículos ficam em `assets/resumes/`; depois de editar um DOCX, gere o PDF correspondente com `soffice --headless --convert-to pdf --outdir assets/resumes assets/resumes/*.docx`; publique essa pasta junto com as páginas. Os downloads usam caminhos relativos e o atributo HTML `download`, sem depender de serviços externos ou JavaScript.
+
+## Compartilhamento e SEO
+
+- `assets/og-image.png` (1200 × 630) é a prévia exibida no LinkedIn, WhatsApp, Slack e X, via Open Graph e Twitter Card.
+- `assets/favicon.svg` é o ícone da aba; `theme-color` acompanha o fundo escuro no navegador mobile.
+- Cada página traz dados estruturados `Person` (JSON-LD) com cargo, localização, competências e perfis.
+- `robots.txt` e `sitemap.xml` (com `hreflang`) ajudam a indexação das duas versões.
+- `404.html` é servida pelo GitHub Pages para endereços inexistentes; usa caminhos absolutos em `/portfolio/`.
 
 ## Executar localmente
 
@@ -65,7 +73,10 @@ portfolio/
 ├── language.js  # Idioma automático e preferência do visitante
 ├── animations.css # Efeitos visuais com as cores originais
 ├── animations.js  # Abertura, feixes, interações e expansão por rolagem
-├── assets/resumes/ # Currículos PT-BR e EN para download
+├── 404.html     # Página de erro do GitHub Pages
+├── robots.txt / sitemap.xml
+├── assets/favicon.svg, assets/og-image.png
+├── assets/resumes/ # Currículos PT-BR e EN (PDF publicado; DOCX é a fonte editável)
 ├── image.png    # Captura histórica, anterior à atualização de 2026
 └── README.md
 ```

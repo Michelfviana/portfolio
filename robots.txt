@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://michelfviana.github.io/portfolio/sitemap.xml
