@@ -21,7 +21,7 @@ Efeitos adaptados da referência [TopDarkFlames.github.io](https://github.com/To
 - Cinco experiências: Total Express / Leega, AgattiTech, Governo de Rondônia, Before e Grupo Energisa.
 - Competências organizadas por contexto, incluindo tecnologias de projetos e laboratórios e tecnologias com familiaridade.
 - Projetos com identificação visual por área, numeração, busca por nome ou tecnologia e filtros combináveis.
-- Quatorze projetos: SisExtens, SecureChain Audit, Magic Scanner, CryptoWatch, PIC-1, Agente Inteligente, Processamento de Imagem v2, Agente de Chat Inteligente, MiniLang, Forecasting de NO₂ com LSTM, Wine Quality Analysis, Software Security Sins Lab, Lousa IA e Review Crew.
+- Quatorze projetos: Review Crew, SisExtens, SecureChain Audit, Magic Scanner, CryptoWatch, PIC-1, Agente Inteligente, Processamento de Imagem v2, Agente de Chat Inteligente, MiniLang, Forecasting de NO₂ com LSTM, Wine Quality Analysis, Software Security Sins Lab e Chalkmap.
 - Destaque de 57+ certificados no perfil.
 - Formação, idiomas, reconhecimentos e catálogo com 58 certificações e cursos: 57 da lista fornecida do LinkedIn e o EHE do currículo, sem duplicações. Inclui datas e filtros por categoria.
 - Catálogo de 58 certificados com cabeçalhos por área, ícones e numeração, em uma área nativa acessível por teclado e sem JavaScript. Os links fornecidos estão associados a 54 cartões com a ação “Ver certificado”, sem exibir códigos de credencial. Os outros quatro aguardam seus links (três certificados Cambridge e EHE). Busca por curso, instituição ou tecnologia, combinada com categoria e contador de resultados.
